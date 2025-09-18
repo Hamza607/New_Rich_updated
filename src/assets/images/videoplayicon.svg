@@ -1,0 +1,21 @@
+<svg width="20" height="19" viewBox="0 0 20 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_dd_5326_514884)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M3.33464 1.5C2.89261 1.5 2.46868 1.67559 2.15612 1.98816C1.84356 2.30072 1.66797 2.72464 1.66797 3.16667V14.8333C1.66797 15.2754 1.84356 15.6993 2.15612 16.0118C2.46868 16.3244 2.89261 16.5 3.33464 16.5H16.668C17.11 16.5 17.5339 16.3244 17.8465 16.0118C18.159 15.6993 18.3346 15.2754 18.3346 14.8333V3.16667C18.3346 2.72464 18.159 2.30072 17.8465 1.98816C17.5339 1.67559 17.11 1.5 16.668 1.5H3.33464ZM7.1888 6.19167C7.20729 6.03235 7.26277 5.87956 7.35079 5.74548C7.43882 5.61141 7.55697 5.49977 7.6958 5.41946C7.83464 5.33915 7.99032 5.29241 8.15043 5.28295C8.31054 5.2735 8.47065 5.30159 8.61797 5.365C9.03797 5.545 9.92463 5.95 11.048 6.59833C11.8371 7.05006 12.5995 7.547 13.3313 8.08667C13.4599 8.18236 13.5644 8.3068 13.6363 8.45004C13.7083 8.59328 13.7458 8.75136 13.7458 8.91167C13.7458 9.07197 13.7083 9.23005 13.6363 9.37329C13.5644 9.51654 13.4599 9.64097 13.3313 9.73667C12.5995 10.2758 11.8371 10.7722 11.048 11.2233C10.2624 11.6815 9.45108 12.0938 8.61797 12.4583C8.47066 12.5219 8.31052 12.5502 8.15034 12.5408C7.99017 12.5314 7.83441 12.4847 7.69552 12.4044C7.55663 12.324 7.43847 12.2123 7.35049 12.0781C7.2625 11.944 7.20713 11.7911 7.1888 11.6317C7.08804 10.7285 7.03907 9.82039 7.04214 8.91167C7.04214 7.61917 7.13547 6.64583 7.1888 6.19167Z" fill="white"/>
+</g>
+<defs>
+<filter id="filter0_dd_5326_514884" x="0.667969" y="0.5" width="18.668" height="18" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1"/>
+<feGaussianBlur stdDeviation="0.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.04 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_5326_514884"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="0.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.08 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_5326_514884" result="effect2_dropShadow_5326_514884"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_5326_514884" result="shape"/>
+</filter>
+</defs>
+</svg>

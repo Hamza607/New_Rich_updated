@@ -1,0 +1,44 @@
+.usergirlImage {
+ 
+  border-radius: 50%;
+  object-fit: cover;
+}
+.radiusTop {
+  border-radius: 8px 8px 0px 0px;
+  /* height: 138px; */
+}
+.box_shadow{
+  border:  1px solid #F2F4F7;
+  border-radius: 5px;
+}
+.selectBox_tags {
+  border: 1px solid rgba(211, 211, 211, 0.645);
+  border-radius: 5px;
+  display: none;
+  margin-top: 10px;
+}
+  .Tabss_list{
+    display: flex;
+  }
+  .Tabss_list2{
+    display: flex;
+  }
+.Homepanel_class{
+  display: flex;
+}
+.border_radius{
+  border-radius: 20px;
+  border: 1px solid lightgray;
+  width: fit-content;
+}
+@media screen and (max-device-width: 768px) {
+  .Homepanel_class{
+    display: block;
+  }
+  .selectBox_tags {
+    display: block;
+  }
+  .Tabss_list{
+    display: none;
+  }
+}

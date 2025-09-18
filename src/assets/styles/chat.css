@@ -1,0 +1,64 @@
+.message_toggle {
+  display: none;
+}
+.comment_Hidden_web {
+  display: none;
+}
+.Comment_section {
+  display: block;
+}
+.linear__back {
+  padding: 20px 0px;
+  background: linear-gradient(to top, #1b1b1b 30%, #10182800 70%);
+}
+.sendMessage{
+  width: 100%;
+  padding: 12px 0px;
+  font-size: 12px;
+  color: #989FA7;
+  border: none;
+  outline: none;
+}
+.sendMessage::placeholder{
+  width: 100%;
+  padding: 12px 0px;
+  font-size: 12px;
+  color: #989FA7;
+  border: none;
+  outline: none;
+}
+.hamburger_Icon {
+  display: none;
+}
+.profile__hiden {
+  display: none;
+}
+@media only screen and (min-device-width: 428px) and (max-device-width: 1024px) {
+.hamburger_Icon {
+  display: none;
+}
+}
+@media only screen and (min-device-width: 320px) and (max-device-width: 428px) {
+.hamburger_Icon {
+  display: block;
+}
+}
+@media only screen and (min-device-width: 320px) and (max-device-width: 1024px) {
+  /* .hamburger_Icon {
+    display: block;
+  } */
+  .profile__hiden {
+    display: flex;
+  }
+}
+@media only screen and (min-device-width: 320px) and (max-device-width: 768px) {
+  .message_toggle {
+    display: flex;
+  }
+  .comment_Hidden_web {
+    display: block;
+  }
+  .Comment_section {
+    display: none;
+  }
+}

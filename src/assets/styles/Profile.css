@@ -1,0 +1,21 @@
+.profile_sideIcon {
+  transform: rotate(90deg);
+  background-color: #32323299;
+  border-radius: 50%;
+  padding: 5px;
+}
+
+.Profile_post_shows {
+  border: 1px solid #F1F1F5;
+  border-radius: 100px;
+}
+.scholar_btn {
+  background-color: #eff8ff;
+  color: #175cd3;
+}
+.Backgorund__image {
+  background-image: url("../../assets/images/backstar.png");
+  background-size: cover;
+  padding: 10px;
+  margin-bottom: 10px;
+}

@@ -1,0 +1,413 @@
+#root {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  --notification-radius: 12px;
+}
+* {
+  font-family: "inter" !important;
+  line-height: 18px;
+}
+.gray_color {
+  color: #989fa7;
+}
+.cursor_pointer {
+  cursor: pointer;
+}
+.sticky-header {
+  position: relative;
+  background: white;
+  transition: all 0.3s ease-in-out;
+  padding: 10px;
+}
+
+.sticky-header.active {
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 20;
+  background: rgba(255, 255, 255, 0.2); /* 80% transparent */
+  backdrop-filter: blur(10px); /* Blur effect */
+  -webkit-backdrop-filter: blur(10px);
+  animation: slideDown 0.3s ease-in-out;
+}
+
+.video-hide-seekbar {
+  /* Firefox */
+  --progress-bar-height: 0px;
+}
+.video-hide-seekbar::-webkit-media-controls-timeline,
+.video-hide-seekbar::-webkit-media-controls-progress-bar {
+  display: none !important;
+}
+.video-hide-seekbar::-webkit-media-controls-current-time-display,
+.video-hide-seekbar::-webkit-media-controls-time-remaining-display {
+  display: none !important;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-10%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.m_96bdd299 {
+  padding: 0px 0px 3px 3px !important;
+}
+.mantine-Notification-root {
+  box-shadow: 0px 4px 6px -2px #10182808;
+  border-radius: 30px;
+  gap: 12px;
+  overflow: hidden;
+}
+.closeButton {
+  color: #98a2b3 !important;
+}
+.mantine-Notification-description {
+  font-weight: 300;
+  color: #101828;
+  font-size: 14px;
+}
+.mantine-Notification-title {
+  font-size: 14px;
+  font-weight: 700;
+}
+.mantine-Notification-closeButton {
+  color: #98a2b3;
+  width: 9px;
+  height: 9px;
+}
+.Modal_tab.m_539e827b:where([data-active]) {
+  color: #175cd3 !important;
+}
+input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+}
+.line_height {
+  line-height: 20px;
+}
+.error_message {
+  color: red;
+  font-size: 12px;
+}
+.m_539e827b:where([data-active]) {
+  color: #175cd3 !important;
+}
+.shadow-lg {
+  box-shadow: 1px 1px 2px solid lightgray !important;
+}
+.border_light {
+  border: 1px solid rgba(211, 211, 211, 0.552);
+}
+.bordergray {
+  border: 1px solid #eaecf0 !important;
+}
+.m_a513464 {
+  width: 663px !important;
+  left: -20%;
+}
+.radius_20 {
+  border-radius: 20px;
+}
+.radius_10 {
+  border-radius: 10px;
+}
+.radius_5 {
+  border-radius: 5px;
+}
+.radius_50 {
+  border-radius: 50% !important;
+}
+.hidden-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, and Edge */
+}
+
+.hidden-scrollbar {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* Internet Explorer 10+ */
+}
+
+.close_btn {
+  position: absolute;
+  top: 0;
+  right: -10px;
+  background: lightgray;
+  border-radius: 50%;
+  padding: 3px;
+  cursor: pointer;
+}
+.text_center {
+  text-align: center;
+}
+.bg-Image {
+  position: relative;
+  width: 100%;
+  background-image: url("./assets//images//loginBack.png");
+  /* min-height: 100vh; */
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 960px;
+}
+
+.bg-Video {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  /* overflow: hidden; */
+  padding-bottom: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.pregressbar .m_2242eb65:where(:first-of-type) {
+  border-radius: 20px !important;
+}
+.background-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover; /* Ensures the video covers the entire container */
+  z-index: -1; /* Places the video behind the content */
+}
+
+.Login_layout {
+  position: relative;
+
+  /* border: 1px solid red; */
+  margin: 20px auto;
+
+  z-index: 1; /* Ensures the content is above the video */
+  color: white; /* Adjust text color for better contrast */
+}
+
+.hidden-icon {
+  display: none;
+}
+.hover {
+  &:hover {
+    background-color: aliceblue;
+  }
+}
+.m_5662a89a {
+  stroke: #ffdc5d !important;
+}
+:where([data-mantine-color-scheme="light"]) .m_5662a89a {
+  fill: white !important;
+}
+.m_5662a89a:where([data-filled]) {
+  fill: #ffdc5d !important;
+}
+.m_9814e45f {
+  background: #101828b2 !important;
+  backdrop-filter: blur(5px) !important;
+}
+.scrollbox1 {
+  overflow-y: auto;
+  scrollbar-width: none; /* Firefox */
+  /* -ms-overflow-style: none; Internet Explorer 10+ */
+}
+.scrollbox {
+  overflow-y: auto;
+}
+
+.m_eae68602:where([data-active]) {
+  background: #101828 !important;
+}
+.m_71ea3ab1:where([data-orientation="horizontal"]) {
+  background: #ffffff80;
+  padding: 8px;
+  width: fit-content;
+  height: 24px;
+  margin: auto;
+  border-radius: 12px;
+}
+.carouselIndicate .m_71ea3ab1:where([data-orientation="horizontal"]) {
+  background: transparent;
+  position: relative;
+  padding: 8px;
+  top: 0px;
+  width: fit-content;
+  height: 24px;
+  margin: auto;
+  border-radius: 12px;
+}
+.carouselIndicate .m_eae68602:where([data-active]) {
+  background: #101828;
+}
+.m_dee7bd2f {
+  margin: 0 !important;
+  width: auto !important;
+}
+.carouselIndicate .m_eae68602:where([data-orientation="horizontal"]) {
+  background: #d0d5dd;
+}
+.m_eae68602:where([data-orientation="horizontal"]) {
+  width: 8px !important;
+  height: 8px !important;
+}
+/* Chrome, Safari and newer Edge (WebKit browsers) */
+::-webkit-scrollbar-thumb {
+  background-color: #cbd5e0;
+  border-radius: 12px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #edf2f7;
+  border-radius: 16px;
+}
+.border_gradient {
+  border: 1px solid rgba(42, 139, 242, 0.6) !important;
+}
+/* Firefox */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e0 #edf2f7;
+}
+
+/* To hide scrollbars (for noscroll class) */
+
+/* WebKit browsers */
+.noscroll::-webkit-scrollbar {
+  width: 0px;
+  height: 0px;
+}
+.accordion_panel .m_4ba554d4 {
+  padding: 0px 0px 0px 10px !important;
+}
+.inputFieldHalf .m_78a94662 {
+  color: black !important;
+}
+.m_a4ceffb {
+  margin-inline-end: 4px !important;
+}
+.steper_active {
+  padding: 20px !important;
+  position: relative;
+}
+.video_height {
+  height: 602px;
+}
+.video_height_grid {
+  height: 300px;
+}
+.steper_active::before {
+  content: "";
+  position: absolute;
+  width: var(--step-width);
+  top: 110%;
+  left: 0;
+  height: 3px;
+  background-color: #2a8bf2;
+}
+/* .m_2a371ac9:where([data-orientation='horizontal']){
+  display: none !important;
+}
+.m_aaf89d0b:where([data-orientation='horizontal']){
+  justify-content: space-between !important;
+}
+.m_f56b1e2c{
+  padding: 20px !important;
+  border-bottom: 2px solid red !important;
+} */
+.m_aaf89d0b:where([data-orientation="horizontal"]) {
+  justify-content: space-between !important;
+}
+.m_1959ad01 {
+  border: 5px solid #eff8ff !important;
+  background-color: #d1e9ff !important;
+}
+.m_1959ad01:where([data-completed]) {
+  background-color: #175cd3 !important;
+}
+.m_2a371ac9:where([data-orientation="horizontal"]) {
+  display: none !important;
+}
+.m_a4ceffb {
+  background-color: transparent !important;
+}
+.noscroll::-webkit-scrollbar-thumb {
+  background-color: #cbd5e0;
+  border-radius: 12px;
+}
+
+.noscroll::-webkit-scrollbar-track {
+  background-color: #edf2f7;
+  border-radius: 16px;
+}
+
+/* Firefox */
+.noscroll {
+  scrollbar-width: none; /* Hides scrollbar in Firefox */
+}
+
+.indicator {
+  width: 8px !important;
+  height: 8px !important;
+}
+.m_7cda1cd6 {
+  display: none !important;
+}
+.iconheartModal {
+  width: 20px;
+}
+
+.m_326d024a:where([data-active]) {
+  color: blue !important;
+  border: none !important;
+}
+.m_326d024a {
+  border: none !important;
+}
+.line_through {
+  text-decoration: line-through !important;
+}
+
+@media only screen and (min-device-width: 320px) and (max-device-width: 1024px) {
+  .video_height {
+    height: 202.5px;
+  }
+  .video_height_grid {
+    height: 100px;
+  }
+}
+@media only screen and (min-device-width: 320px) and (max-device-width: 768px) {
+  .bg-Image {
+    height: auto;
+    background-image: linear-gradient(45deg, white, white);
+  }
+  .Text_menu {
+    font-size: 10px !important;
+  }
+  .icon__menu {
+    width: 16px !important;
+  }
+  .iconheartModal {
+    width: 16px;
+  }
+  .mbl_screen {
+    display: none;
+  }
+  .m_a513464 {
+    width: 100% !important;
+    left: 0;
+  }
+}
+@media only screen and (min-device-width: 320px) and (max-device-width: 360px) {
+  .Action__sidebar {
+    position: "absolute";
+    right: 40px !important;
+    top: 30px !important;
+  }
+}

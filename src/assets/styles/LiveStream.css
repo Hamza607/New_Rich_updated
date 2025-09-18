@@ -1,0 +1,23 @@
+.stream_input {
+    background-color: #f1f1f533 !important;
+    width: 100% !important;
+    border: none;
+    outline: none;
+    padding: 8px 10px;
+    color: white;
+    backdrop-filter: blur(10px);
+    margin: 10px 0px;
+    border: 1px solid rgba(123, 122, 122, 0.295);
+  }
+  .stream_input::placeholder {
+        color: lightgray;
+  }
+.Heart_icon{
+    position: absolute;
+    top: 18px;
+    right: 10px;
+}
+.back__drop{
+  backdrop-filter: blur(20px);
+  background-image: linear-gradient(to bottom , #101828cf, #101828ae);
+}

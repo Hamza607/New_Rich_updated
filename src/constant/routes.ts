@@ -1,0 +1,28 @@
+export const ROUTES = {
+  AUTH: {
+    LOGIN: "/login",
+    FORGET_PASSWORD: "/forget-password",
+    RESET_PASSWORD: "/reset-password",
+    CREATE_ACCOUNT: "/register/:referral?",
+    // CONNECT_MVP_COURSE: '/:username/:training_slug/:user_email',
+    // CONNECT_MVP: '/:user_email'
+  },
+  SPLASHPAGE: "/",
+  HOME: "/feed",
+  FORYOU: "/for-you",
+  SETTINGS: "/settings/*",
+  NOTIFICATION: "/notifications",
+  PROFILEID: "/:username/:training_slug?",
+  PROFILE: "/:username",
+  USERPROFILE: "/user-profile",
+  BOOKMARK: "/bookMarks",
+  SUBSCRIPTION: "/subscription",
+  USERPANEL: "/user-panel",
+  CREATORPANEL: "/creator-panel",
+  AFFILIATE: "/affiliate-program",
+  BECOMECREATOR: "/become-creator",
+  MESSAGES: "/messages/*",
+  LIVESTREAM: "/live-stream",
+  CREATECOURSE: "/course",
+  MYSUBSCRIPTIONS: "/my-subscriptions",
+};

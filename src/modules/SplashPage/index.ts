@@ -1,0 +1,1 @@
+export {default as SplashPageContainer} from "./containers/SplashPageContainer";

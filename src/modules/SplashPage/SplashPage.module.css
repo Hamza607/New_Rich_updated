@@ -1,0 +1,277 @@
+.mainWrapper {
+    position: relative;
+    overflow-x: hidden;
+    background: linear-gradient(180deg, #030E1F 8.24%, #030E1F 8.24%, #175CD3 91.55%)
+}
+
+.mainWrapper::after {
+    content: "";
+    width: 100%;
+    height: 66%;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(180deg, rgba(0, 43, 107, 0.00) 38.76%, rgba(0, 14, 36, 0.39) 64.22%, rgba(0, 2, 5, 0.55) 88.84%);
+    z-index: 1;
+}
+
+.contentContainer {
+    position: relative;
+    /* overflow: auto; */
+    z-index: 2;
+}
+
+.header {
+    padding: 20px;
+
+    @media (max-width: 767.98px) {
+        padding-left: 0;
+        padding-right: 0;
+        flex-direction: column;
+    }
+}
+
+.headerButtons {
+    display: flex;
+    @media (max-width: 767.98px) {
+        flex-direction: column;
+        margin-top: 15px;
+    }
+}
+
+.logo {
+    @media (max-width: 767.98px) {
+        width: 35px;
+        overflow: hidden;
+    }
+}
+
+.inputLabel {
+    display: inline-block;
+    font-weight: 500;
+    word-break: break-word;
+    cursor: default;
+    -webkit-tap-highlight-color: transparent;
+    color: white;
+    font-size: var(--input-label-size, var(--mantine-font-size-sm));
+}
+
+input[type=tel] {
+    width: 100% !important;
+}
+
+.logoImg {
+    display: block;
+    width: 140px;
+}
+
+.mainHeading {
+    font-size: 66px;
+    font-weight: 700;
+
+    @media (max-width: 767.98px) {
+        font-size: 48px;
+        line-height: 58px;
+        letter-spacing: -0.96px;
+        margin-bottom: 12px;
+        text-align: center;
+    }
+}
+
+.banner {
+    @media (max-width: 767.98px) {
+        padding: 0 !important;
+    }
+}
+
+.subHeading {
+    font-size: 30px;
+    text-align: center;
+
+    @media (max-width: 767.98px) {
+        font-size: 24px;
+        line-height: 32px;
+        letter-spacing: 0;
+        margin-bottom: 16px;
+    }
+}
+
+.contentHeading {
+    font-size: 30px;
+    color: white;
+
+    @media (max-width: 767.98px) {
+        font-size: 24px;
+        line-height: 32px;
+        letter-spacing: -0.48px;
+        margin-bottom: 12px;
+    }
+}
+
+.subHeading .link {
+    /* style={{ textAlign: 'center', fontSize: '30px', color: 'white', marginLeft: '5px', textDecoration: 'underline' }} */
+    font-size: 30px;
+    color: white;
+    margin-left: 5px;
+    text-decoration: underline;
+
+    @media (max-width: 767.98px) {
+        font-size: 24px;
+        line-height: 32px;
+        letter-spacing: 0;
+        margin-bottom: 16px;
+    }
+}
+
+.contentText {
+    font-size: 18px;
+    color: white;
+
+    @media screen and (max-width: 767.98px) {
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+}
+
+.countDownText {
+    font-size: 72px;
+    color: white;
+    font-weight: 700;
+    text-align: right;
+    width: 100%;
+
+    @media screen and (max-width: 767.98px) {
+        padding: 20px;
+        font-size: 48px;
+        text-align: center;
+    }
+}
+
+.headerIcon {
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.modalTitle {
+    font-size: 18px;
+    font-weight: 600;
+    color: #101828;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.modalText {
+    font-size: 14px;
+    font-weight: 400;
+    color: #475467;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.countDownContainer {
+    @media screen and (max-width: 767.98px) {
+        justify-content: center;
+    }
+}
+
+.countDown {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 12px;
+}
+.countDownItem {
+    width: 110px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    @media screen and (max-width: 767.98px) {
+        width: 50px;
+    }
+
+    @media screen and (max-width: 375px) {
+        width: 50px;
+    }
+}
+
+.countDownItemValue {
+    font-size: 75px;
+    font-weight: 700;
+    color: #fff;
+    line-height: 80px;
+    letter-spacing: -2.26px;
+    @media screen and (max-width: 767.98px) {
+        font-size: 45px;
+    }
+    @media screen and (max-width: 375px) {
+        font-size: 45px;
+    }
+}
+
+.countDownItemText {
+    font-size: 18px;
+    font-weight: 600;
+    color: #EAECF0;
+    line-height: 1.1;
+    @media screen and (max-width: 767.98px) {
+        font-size: 15px;
+    }
+
+    @media screen and (max-width: 375px) {
+        font-size: 15px;
+    }
+}
+
+.countDownSpan {
+    font-family: "Sora", sans-serif;
+    font-size: 36px;
+    font-weight: 600;
+    color: #fff;
+    line-height: 1;
+    margin-bottom: 30px;
+}
+
+.contentSection {
+    @media screen and (max-width: 767.98px) {
+        flex-direction: column;
+    }
+
+    @media screen and (max-width: 860px) {
+        flex-direction: column;
+    }
+}
+
+.smCol {
+    @media screen and (max-width: 767.98px) {
+        flex-direction: column;
+    }
+}
+
+.globeSM {
+    display: block;
+    position: absolute;
+    top: -150px;
+    right: -225px;
+    width: 140%;
+    z-index: 0;
+
+    @media (min-width: 767.98px) {
+        display: none;
+    }
+}
+
+.globeLG {
+    position: absolute;
+    width: 56%;
+    right: 0;
+    bottom: 0;
+    height: 400px;
+    overflow: hidden;
+
+    @media (max-width: 767.98px) {
+        display: none;
+    }
+}
